@@ -35,7 +35,7 @@
     <h2 style="margin:0 0 10px; font-size:22px; font-weight:400; color:#e8eaf0;">Секретный сюка парол</h2>
     <p style="margin:0 0 22px; font-size:14px; color:#a9afbe; line-height:1.6;">Введи кодовое слово, чтобы открыть свой рождественский сюрприз 🤍</p>
     <input id="secret-input" type="text" placeholder="Пароль..." autocomplete="off" style="display:block; width:100%; max-width:100%; box-sizing:border-box; padding:12px 16px; margin:0 0 12px; border:1px solid rgba(190,205,230,0.3); border-radius:12px; background:#0a0a0e; color:#ffffff; font-size:15px; text-align:center; outline:none;">
-    <button id="secret-btn" type="button" style="display:block; width:100%; box-sizing:border-box; padding:13px; border:none; border-radius:12px; background:#8298b8; color:#0a0a0e; font-size:14px; font-weight:500; cursor:pointer;">Открыть открытку</button>
+    <button id="secret-btn" type="button" onclick="if(document.getElementById('secret-input').value.trim().toLowerCase()==='23.09.2026'){document.getElementById('secret-lock').style.display='none';}else{document.getElementById('secret-err').style.display='block';}" style="display:block; width:100%; box-sizing:border-box; padding:13px; border:none; border-radius:12px; background:#8298b8; color:#0a0a0e; font-size:14px; font-weight:500; cursor:pointer;">Открыть открытку</button>
     <p id="secret-err" style="margin:12px 0 0; font-size:13px; color:#e57373; display:none;">Неа, попробуй ещё раз, киса!</p>
   </div>
 </div>
